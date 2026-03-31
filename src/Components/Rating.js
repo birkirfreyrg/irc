@@ -1,5 +1,4 @@
 import img from "../images/illustration-thank-you.svg";
-import '../styles/Rating.css';
 
 function Rating(props) {
 

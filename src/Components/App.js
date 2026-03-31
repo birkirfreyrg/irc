@@ -1,6 +1,5 @@
 import img from "../images/icon-star.svg";
 import { useState } from "react";
-import '../styles/App.css';
 import Rating from './Rating';
 
 function App() {
